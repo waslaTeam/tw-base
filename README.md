@@ -6,18 +6,26 @@ This starter kit provides a foundation for building custom Twilight components f
 
 ## Getting Started
 
-1. Clone this repository
-2. Remove the example components in `src/components/` using:
+1. Copy this repository, then change `name` and `repository` in `package.json` and `twilight-bundle.json`
+2. Run `pnpm install` (npm and yarn are not supported by Salla's SDK)
+3. Create your first component:
    ```
-   tw-delete-component
+   pnpm tw-create-component <component-name>
    ```
-3. Create your own components using the component generator:
+4. Remove the example once you have your own component:
    ```
-   tw-create-component <component-name>
+   pnpm tw-delete-component starter-section
    ```
-4. Run `pnpm install` to install dependencies
-5. Run `pnpm run dev` to start the development server
-6. Run `pnpm run build` to build your components for production
+5. Run `pnpm dev` to open the demo page
+6. Run `pnpm typecheck` and `pnpm build` before you commit
+
+Keep at least one component in `src/components/`. With none, Salla's build plugin turns itself off and the build stops with `Could not resolve entry module "index.html"`.
+
+In each `index.ts`, don't write the word "class" followed by another word above the component's own class, even in a comment. Salla's plugin registers the first match it finds.
+
+## Landing pages
+
+The same base works for landing pages. Add `"features": ["landing-page-templates"]` to `twilight-bundle.json` and save 2 to 4 templates from the demo page. After building, `pnpm tw-preview` publishes a shareable preview through your Salla partner account.
 
 ## Project Structure
 

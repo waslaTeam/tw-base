@@ -10,5 +10,53 @@
     "author_email": "omar@wasla.tech",
     "support_url": "",
     "repository": "https://github.com/waslaTeam/tw-base",
-    "components": []
+    "components": [
+        {
+            "title": "قسم البداية",
+            "icon": "sicon-layout-grid",
+            "name": "starter-section",
+            "key": "b787eb98-bcfc-46cc-aaab-86bc03803974",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "props": {
+                "min-height": "160px"
+            },
+            "fields": [
+                {
+                    "id": "title",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "multilanguage": true,
+                    "required": true,
+                    "maxLength": 80,
+                    "placeholder": "أدخل العنوان هنا...",
+                    "value": "عنوان القسم"
+                },
+                {
+                    "id": "text",
+                    "icon": "sicon-paragraph",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "multilanguage": true,
+                    "required": false,
+                    "maxLength": 300,
+                    "placeholder": "أدخل النص هنا...",
+                    "value": "نص قصير يوضح فكرة القسم."
+                },
+                {
+                    "id": "accent",
+                    "icon": "sicon-color-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "اللون المميز",
+                    "required": false,
+                    "description": "اتركه فارغاً لاستخدام لون المتجر",
+                    "value": ""
+                }
+            ]
+        }
+    ],
+    "templates": []
 }
