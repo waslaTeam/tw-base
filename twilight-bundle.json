@@ -1,0 +1,14 @@
+{
+    "name": {
+        "ar": "Base",
+        "en": "Base"
+    },
+    "description": {
+        "ar": "",
+        "en": ""
+    },
+    "author_email": "omar@wasla.tech",
+    "support_url": "",
+    "repository": "https://github.com/waslaTeam/tw-base",
+    "components": []
+}
